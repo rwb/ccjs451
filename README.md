@@ -742,7 +742,7 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 
 ### Lesson 22 - Tuesday 11/24/26
 
-* Reminders: your second prevention reports are due on Tuesday 12/1/26; the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom).
+* Reminders: your second prevention reports are due on Tuesday 12/1/26 (1 week from today); the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom).
 * We now turn to the issue of [police officers in schools](https://www.tandfonline.com/doi/pdf/10.1080/07418825.2011.615754?casa_token=rFqnkcuWxLQAAAAA:k4hzBv_jbREMkG0_V0TghvbXMN0r0i7tXR64Erg7HYJXjU1a4yvm4t0JUIIJhZ4X9tg_PYxSCCo).
 * Paper was published in 2013 so the reference period at the beginning is the early 2000's (an increasingly prominent police presence in schools over the time period).
 * There has been a significant federal involvement in the national increase in school police deployment (i.e., federal funding)
