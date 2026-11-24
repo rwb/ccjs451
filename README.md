@@ -745,8 +745,16 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * Reminders: your second prevention reports are due on Tuesday 12/1/26; the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom).
 * We now turn to the issue of [police officers in schools](https://www.tandfonline.com/doi/pdf/10.1080/07418825.2011.615754?casa_token=rFqnkcuWxLQAAAAA:k4hzBv_jbREMkG0_V0TghvbXMN0r0i7tXR64Erg7HYJXjU1a4yvm4t0JUIIJhZ4X9tg_PYxSCCo).
 * Paper was published in 2013 so the reference period at the beginning is the early 2000's (an increasingly prominent police presence in schools over the time period).
-* There has been a significant federal involvement in the national increase in school police deployment.
+* There has been a significant federal involvement in the national increase in school police deployment (i.e., federal funding)
 * An important driver was concerns about safety and juvenile crime.
-* They also arose during a time when school officials were being legally constrained to limit suspensions and exclusions from public schools.
+* They also arose during a time when school officials were being legally constrained to limit the amount of discretion being used in disciplinary matters. 
 * Transfer of school discipline needs to the legal and criminal justice system.
 * Benefits and concerns associated with the prevalent link between schools and criminal justice agencies.
+* Barriers to understanding the effects of police officers in schools on outcomes of public concern.
+* Page 625: 4 outcomes considered in this study include: (1) crime at school; (2) formal cj system processing; (3) disciplinary outcomes; and (4) effects on different groups of students.
+* Unit of analysis is individual schools pp. 626-27.
+* Probability sampling design is discussed on pp. 626-27
+* Outcome measures discussed on p. 627
+* Results are discussed on pp. 632-642
+* Note that some of the analyses are *cross-sectional* while other analyses are *longitudinal*.
+* Question for discussion: What is the significance of this distinction?
