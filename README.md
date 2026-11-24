@@ -744,14 +744,20 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 
 * Reminders: your second prevention reports are due on Tuesday 12/1/26 (1 week from today); the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom).
 * We now turn to the issue of [police officers in schools](https://www.tandfonline.com/doi/pdf/10.1080/07418825.2011.615754?casa_token=rFqnkcuWxLQAAAAA:k4hzBv_jbREMkG0_V0TghvbXMN0r0i7tXR64Erg7HYJXjU1a4yvm4t0JUIIJhZ4X9tg_PYxSCCo).
-* Paper was published in 2013 so the reference period at the beginning is the early 2000's (an increasingly prominent police presence in schools over the time period).
-* There has been a significant federal involvement in the national increase in school police deployment (i.e., federal funding)
-* An important driver was concerns about safety and juvenile crime.
-* They also arose during a time when school officials were being legally constrained to limit the amount of discretion being used in disciplinary matters. 
-* Transfer of school discipline needs to the legal and criminal justice system.
-* Benefits and concerns associated with the prevalent link between schools and criminal justice agencies.
-* Barriers to understanding the effects of police officers in schools on outcomes of public concern.
+* Paper was published in 2013 so the reference period at the beginning is the mid 2000's (an increasingly prominent police presence in schools over the time period).
+* There has been a significant federal involvement in the national increase in school police deployment (i.e., federal funding; pp. 620-21)
+* An important driver was concerns about safety and juvenile crime (p. 621).
+* They also arose during a time when school officials were being legally constrained to limit the amount of discretion being used in disciplinary matters (in class, here, I made an analogy between determinate and indeterminate sentencing in the criminal justice system; pp. 621-22). 
+* Transfer of school discipline needs to the legal and criminal justice system (pp. 622-23).
+* Benefits and concerns associated with the prevalent link between schools and criminal justice agencies (pp. 622-23).
+* Barriers to understanding the effects of police officers in schools on outcomes of public concern (pp. 623-24); counterfactual outcomes, control group, consistency of measurement and adequate sample size.
 * Page 625: 4 outcomes considered in this study include: (1) crime at school; (2) formal cj system processing; (3) disciplinary outcomes; and (4) effects on different groups of students.
+* Local implementation means that the presence of police officers in schools could mean very different things in different communities.
+
+### Lesson 23 - Tuesday 12/1/26
+
+* Reminders: your second prevention reports are due today (Tuesday 12/1/26); the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom).
+* We are continuing our review of Na and Gottfredson's national evaluation of [police officers in schools](https://www.tandfonline.com/doi/pdf/10.1080/07418825.2011.615754?casa_token=rFqnkcuWxLQAAAAA:k4hzBv_jbREMkG0_V0TghvbXMN0r0i7tXR64Erg7HYJXjU1a4yvm4t0JUIIJhZ4X9tg_PYxSCCo).
 * Unit of analysis is individual schools pp. 626-27.
 * Probability sampling design is discussed on pp. 626-27
 * Outcome measures discussed on p. 627
