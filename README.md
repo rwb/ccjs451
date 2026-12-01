@@ -760,7 +760,10 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * We are continuing our review of Na and Gottfredson's national evaluation of [police officers in schools](https://www.tandfonline.com/doi/pdf/10.1080/07418825.2011.615754?casa_token=rFqnkcuWxLQAAAAA:k4hzBv_jbREMkG0_V0TghvbXMN0r0i7tXR64Erg7HYJXjU1a4yvm4t0JUIIJhZ4X9tg_PYxSCCo).
 * Unit of analysis is individual schools pp. 626-27.
 * Probability sampling design is discussed on pp. 626-27
-* Outcome measures discussed on p. 627
+* Outcome measures discussed on p. 627 (officially recorded crimes, % of crimes reported to police, % of crimes leading to student removal).
 * Results are discussed on pp. 632-642
 * Note that some of the analyses are *cross-sectional* while other analyses are *longitudinal*.
 * Question for discussion: What is the significance of this distinction?
+* Key issue: police officers are more likely to be placed in schools that have greater crime levels (p. 637, Table 2)
+* To address this issue, the longitudinal data focus on whether police were *added* (pp. 638-639, Tables 3-4)
+* 
