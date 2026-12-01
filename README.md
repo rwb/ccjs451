@@ -774,3 +774,8 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 ---
 
 * Our next study focuses on [whether increased street lighting prevents crime](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs10940-020-09490-6.pdf).
+* This study is a good example of *situational crime prevention*.
+* What do the authors mean by a "nudge"?
+* What examples of standard approaches to urban crime prevention are given by the authors?
+* The authors point to "two well-documented empirical regularities" (p. 128).
+* Key theoretical ideas: deterrence and incapacitation (p. 129).
