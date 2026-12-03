@@ -779,3 +779,9 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * What examples of standard approaches to urban crime prevention are given by the authors?
 * The authors point to "two well-documented empirical regularities" (p. 128).
 * Key theoretical ideas: deterrence and incapacitation (p. 129).
+
+### Lesson 24 - Thursday 12/3/26
+
+* Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom).
+* We are continuing our review of [whether increased street lighting prevents crime](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs10940-020-09490-6.pdf).
+* 
