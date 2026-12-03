@@ -787,4 +787,20 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 
 * Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom).
 * We are continuing our review of [whether increased street lighting prevents crime](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs10940-020-09490-6.pdf).
-* 
+* deterrence themes are discussed on pp. 130-131 (certainty, swiftness, severity of punishment)
+* street lighting could also influence the behavior of actual and potential crime victims (p. 131)
+* other key theoretical perspectives: collective efficacy, broken windows (p. 132).
+* meta-analysis/systematic reviews from prior literature (pp. 132-133)
+* key themes from the literature: inadequate/nonexistent comparison groups, small sample sizes, and age of the studies (and data; p. 133).
+* overall, the prior evidence suggests a beneficial effect of street lighting but the evidence is weak.
+* an interesting exception arises from a study of the effects of the switch between standard time and daylight savings time (effects on robbery; p. 134).
+* enhanced street lighting is costly so "the city wanted to lauch a pilot study to investigate the extent to which increased lighting would be effective in reducing serious crime" (p. 134).
+* light towers are described on pp. 135-136 (also one case of treatment noncompliance was noted on p. 136).
+* this study stands out for being a randomized experiment; 40 NYC communities received the treatment and 40 received the control (business-as-usual) condition (p. 137).
+* 319 light towers were allocated to the 40 communities that received the treatment (p. 137).
+* some communities received a higher "lighting dosage" than other communities; leads to dose-response curve estimation (p. 137)
+* comparison of the treatment and control groups on pre-treatment characteristics (p. 141).
+* outcomes were based on police records of crimes (index and less serious crimes) and arrests (pp. 138-139).
+* crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)".
+* arrest results (p. 147) reveal a 24% reduction.
+* authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
