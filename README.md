@@ -765,6 +765,9 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * Results are discussed on pp. 632-642
 * Note that some of the analyses are *cross-sectional* while other analyses are *longitudinal*.
 * Question for discussion: What is the significance of the cross-sectional/longitudinal distinction?
+* Cross-sectional research examines a snapshot in time.
+* Longitudinal research allows for the study of what stays the same and what changes over time.
+* The over-time dimension can be helpful for causal analysis because if *x* is a cause of *y*, then a change in *x* should be followed by a change in *y*.
 * Key issue: police officers are more likely to be placed in schools that have greater crime levels (p. 637, Table 2)
 * To address this issue, the longitudinal data focus on whether police were *added* (pp. 638-639, Tables 3-4)
 * Based on these tables (plus Table 5 on p. 641) there is no clear evidence that adding police resulted in safer schools.
