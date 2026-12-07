@@ -805,7 +805,7 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * arrest results (p. 147) reveal a 24% reduction.
 * authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
 
-### Lesson 25
+### Lesson 25 - Tuesday 12/10/26
 
 * Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom); I am providing some review questions below which we will discuss on Thursday 12/10 (our last class day).
 * comparison of the treatment and control groups on pre-treatment characteristics (p. 141).
