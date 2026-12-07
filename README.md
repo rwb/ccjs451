@@ -804,3 +804,24 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)".
 * arrest results (p. 147) reveal a 24% reduction.
 * authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
+
+### Lesson 25
+
+* Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom); I am providing some review questions below which we will discuss on Thursday 12/10 (our last class day).
+* comparison of the treatment and control groups on pre-treatment characteristics (p. 141).
+* outcomes were based on police records of crimes (index and less serious crimes) and arrests (pp. 138-139).
+* crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)".
+* arrest results (p. 147) reveal a 24% reduction.
+* authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
+
+---
+
+#### Final Exam Review Questions (discussed on Thursday 12/10/26)
+
+* Considering the Cambridge-Somerville Youth Study, the subjective assessments of program participants could be characterized as: (a) positive; (b) negative; (c) mixed.
+* One argument for having police officers in schools is that it can foster long-term improved police-community relationships: (a) true; (b) false
+* The idea that if *x* is a cause of *y* then a change in *x* should be followed by a change in *y* implies: (a) necessity; (b) sufficiency.
+* In your own words, describe the key difference between a cross-sectional study and a longitudinal study.
+* It is impossible to distinguish between causation and correlation with knowledge based on observational studies: (a) true; (b) false
+* A key issue in the Baltimore City Drug Treatment Court is that some of the people who went through the program still used drugs. Does this mean the treatment was not effective? Why or why not?
+* In the school resource officer study discussed in class, it was demonstrated that schools with police officers had experienced ____ crime levels in the past. (a) higher; (b) lower; (c) neither a nor b is correct; about the same levels.
