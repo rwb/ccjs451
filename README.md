@@ -811,7 +811,7 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * We are concluding our review of [whether increased street lighting prevents crime](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs10940-020-09490-6.pdf).
 * comparison of the treatment and control groups on pre-treatment characteristics (p. 141).
 * outcomes were based on police records of crimes (index and less serious crimes) and arrests (pp. 138-139).
-* crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)" → (sign identification vs. point identification)
+* crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)" → (sign identification vs. point identification); in this study, our conclusions about the sign of the effect (beneficial) are much more certain than the magnitude of the effect (wide confidence interval). 
 * arrest results (p. 147) reveal a 24% reduction.
 * authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
 
@@ -820,7 +820,8 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * We now turn to Study #11 concerning [target hardening and household burglary](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs11292-021-09494-7.pdf).
 * Continuity of household burglary victimization (p. 398); past victimization is linked to future victimization; mechanism underlying this correlation is unclear.
 * Two possible groups of explanations: continuity of "existing vulnerability" or contagion (the article uses the example of sharing knowledge among offenders about the vulnerability of a location after it has been victimized once).
-* There is also a time dimension to the risk of new victimizations among households that have been victimized in the past (a time decay function; also on p. 398).
+* There is also a time dimension to the risk of new victimizations among households that have been victimized in the past (a time decay function; also on p. 398); I summarized this by saying "recency matters".
+* If we want to prevent repeat victimization, identifying households that have been recently victimized is a good place to start.
 * This paper looks at an initiative that focuses on making targets less attractive and accessible to potential offenders (pp. 398-399).
 * The focus is not on preventing initial instances of burglary but instead concentrating efforts on households that have already been victimized; efforts to reduce *repeat victimization* (pp. 399-400). By the way, in case you're interested in reading more about repeat victimization, you can see my recent paper in the [Annual Review of Criminology](https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-111523-122542).
 * Eligibility and intervention approach are discussed on p. 401.
