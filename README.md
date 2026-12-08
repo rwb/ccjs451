@@ -805,14 +805,21 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * arrest results (p. 147) reveal a 24% reduction.
 * authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
 
-### Lesson 25 - Tuesday 12/10/26
+### Lesson 25 - Tuesday 12/8/26
 
-* Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom); I am providing some review questions below which we will discuss on Thursday 12/10 (our last class day).
+* Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom); I am providing some review questions below which we will discuss on Thursday 12/10 (our last class day); Also please recall that we did not cover study #11 but I mentioned that I would put a couple of extra credit questions on the final exam that pertain to this study. 
+* We are concluding our review of [whether increased street lighting prevents crime](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs10940-020-09490-6.pdf).
 * comparison of the treatment and control groups on pre-treatment characteristics (p. 141).
 * outcomes were based on police records of crimes (index and less serious crimes) and arrests (pp. 138-139).
-* crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)".
+* crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)" → (sign identification vs. point identification)
 * arrest results (p. 147) reveal a 24% reduction.
 * authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
+
+---
+
+* We now turn to Study #11 concerning [target hardening and household burglary](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs11292-021-09494-7.pdf).
+* 
+
 
 ---
 
