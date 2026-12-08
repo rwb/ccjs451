@@ -822,8 +822,7 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * Two possible groups of explanations: continuity of "existing vulnerability" or contagion (the article uses the example of sharing knowledge among offenders about the vulnerability of a location after it has been victimized once).
 * There is also a time dimension to the risk of new victimizations among households that have been victimized in the past (a time decay function; also on p. 398).
 * This paper looks at an initiative that focuses on making targets less attractive and accessible to potential offenders (pp. 398-399).
-* 
-
+* The focus is not on preventing initial instances of burglary but instead concentrating efforts on households that have already been victimized; efforts to reduce *repeat victimization*. By the way, in case you're interested in reading more about repeat victimization, you can see my recent paper in the [Annual Review of Criminology](https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-111523-122542).
 
 ---
 
