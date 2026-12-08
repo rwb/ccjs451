@@ -818,6 +818,10 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 ---
 
 * We now turn to Study #11 concerning [target hardening and household burglary](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs11292-021-09494-7.pdf).
+* Continuity of household burglary victimization (p. 398); past victimization is linked to future victimization; mechanism underlying this correlation is unclear.
+* Two possible groups of explanations: continuity of "existing vulnerability" or contagion (the article uses the example of sharing knowledge among offenders about the vulnerability of a location after it has been victimized once).
+* There is also a time dimension to the risk of new victimizations among households that have been victimized in the past (a time decay function; also on p. 398).
+* This paper looks at an initiative that focuses on making targets less attractive and accessible to potential offenders (pp. 398-399).
 * 
 
 
