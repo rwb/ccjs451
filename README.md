@@ -843,11 +843,14 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (in our regular classroom).
 * I listed some review questions in our last class and I will go over those today.
 * Also please recall that we did not cover study #7 but I mentioned that I would put a couple of extra credit questions on the final exam that pertain to this study.
-* I am also going to add 1-2 extra credit questions for study #12 since we will not be able to get to that either. 
+* I am also going to add 1-2 extra credit questions for study #12 since we will not be able to get to that either.
+* You will be able to score as high as 110 points on the final exam (with regular + extra credit questions included).
 * We are continuing our discussion of [target hardening and household burglary](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs11292-021-09494-7.pdf) (which is study #11).
 * Eligibility and intervention process are discussed on page 401.
 * The randomization procedure is discussed on page 402.
 * Outcome measures were discussed on pages 403-405 (both official record and survey-based outcome measures were used).
 * Diagram on page 406 does a good job of summarizing the experiment's case flow process.
-* Table 1 assesses *pretreatment balance* in terms of the type of household (they call it "tenure"); page 407.
-* 
+* Treatment noncompliance was a problem in the study (treatment cases not getting treatment and control cases that received the treatment).
+* The study was also done over a 1-year "fixed window" meaning that the cases that entered the experiment first were followed for 1 year but the cases that entered the experiment later were followed for less time.
+* The fixed window does not cause a biased comparison because the window was limited in similar ways for both the treatment and the control groups.
+* The study found no evidence that the LLL intervention (lights, locks, and lines of sight) reduced new household burglary victimization (p. 410).
