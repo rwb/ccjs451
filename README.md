@@ -804,3 +804,50 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)".
 * arrest results (p. 147) reveal a 24% reduction.
 * authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
+
+### Lesson 25 - Tuesday 12/8/26
+
+* Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (regular classroom); I am providing some review questions below which we will discuss on Thursday 12/10 (our last class day); Also please recall that we did not cover study #7 but I mentioned that I would put a couple of extra credit questions on the final exam that pertain to this study. 
+* We are concluding our review of [whether increased street lighting prevents crime](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs10940-020-09490-6.pdf).
+* comparison of the treatment and control groups on pre-treatment characteristics (p. 141).
+* outcomes were based on police records of crimes (index and less serious crimes) and arrests (pp. 138-139).
+* crime results (pp. 151-152) reveal a "35% reduction in outdoor, nighttime index crimes (confidence interval = 8-55%)" → (sign identification vs. point identification); in this study, our conclusions about the sign of the effect (beneficial) are much more certain than the magnitude of the effect (wide confidence interval). 
+* arrest results (p. 147) reveal a 24% reduction.
+* authors conclude that the reduction in both crimes and arrests suggest a deterrence effect rather than an incapacitation effect.
+
+---
+
+* We now turn to Study #11 concerning [target hardening and household burglary](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs11292-021-09494-7.pdf).
+* Continuity of household burglary victimization (p. 398); past victimization is linked to future victimization; mechanism underlying this correlation is unclear.
+* Two possible groups of explanations: continuity of "existing vulnerability" or contagion (the article uses the example of sharing knowledge among offenders about the vulnerability of a location after it has been victimized once).
+* There is also a time dimension to the risk of new victimizations among households that have been victimized in the past (a time decay function; also on p. 398); I summarized this by saying "recency matters".
+* If we want to prevent repeat victimization, identifying households that have been recently victimized is a good place to start.
+* This paper looks at an initiative that focuses on making targets less attractive and accessible to potential offenders (pp. 398-399).
+* The focus is not on preventing initial instances of burglary but instead concentrating efforts on households that have already been victimized; efforts to reduce *repeat victimization* (pp. 399-400). By the way, in case you're interested in reading more about repeat victimization, you can see my recent paper in the [Annual Review of Criminology](https://www.annualreviews.org/content/journals/10.1146/annurev-criminol-111523-122542).
+* Eligibility and intervention approach are discussed on p. 401.
+
+---
+
+#### Final Exam Review Questions (discussed on Thursday 12/10/26)
+
+* Considering the Cambridge-Somerville Youth Study, the subjective assessments of program participants could be characterized as: (a) positive; (b) negative; (c) mixed.
+* One argument for having police officers in schools is that it can foster long-term improved police-community relationships: (a) true; (b) false
+* The idea that if *x* is a cause of *y* then a change in *x* should be followed by a change in *y* implies: (a) necessity; (b) sufficiency.
+* In your own words, describe the key difference between a cross-sectional study and a longitudinal study.
+* It is impossible to distinguish between causation and correlation with knowledge based on observational studies: (a) true; (b) false
+* A key issue in the Baltimore City Drug Treatment Court is that some of the people who went through the program still used drugs. Does this mean the treatment was not effective? Why or why not?
+* In the school resource officer study discussed in class, it was demonstrated that schools with police officers had experienced ____ crime levels in the past. (a) higher; (b) lower; (c) neither a nor b is correct; about the same levels.
+
+### Lesson 26 - Thursday 12/10/26
+
+* Reminder: the final exam is Friday 12/18 from 4 to 5:15pm (in our regular classroom).
+* I listed some review questions in our last class and I will go over those today.
+* Also please recall that we did not cover study #7 but I mentioned that I would put a couple of extra credit questions on the final exam that pertain to this study.
+* I am also going to add 1-2 extra credit questions for study #12 since we will not be able to get to that either. 
+* We are continuing our discussion of [target hardening and household burglary](https://link-springer-com.proxy-um.researchport.umd.edu/content/pdf/10.1007%2Fs11292-021-09494-7.pdf) (which is study #11).
+* Eligibility and intervention process are discussed on page 401.
+* The randomization procedure is discussed on page 402.
+* Outcome measures were discussed on pages 403-405 (both official record and survey-based outcome measures were used).
+* Diagram on page 406 does a good job of summarizing the experiment's case flow process.
+* Table 1 assesses *pretreatment balance* in terms of the type of household (they call it "tenure"); page 407.
+* 
