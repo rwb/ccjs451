@@ -854,3 +854,11 @@ Upper Bound = 0.578*0.719+1*0.281 = 0.697
 * The study was also done over a 1-year "fixed window" meaning that the cases that entered the experiment first were followed for 1 year but the cases that entered the experiment later were followed for less time.
 * The fixed window does not cause a biased comparison because the window was limited in similar ways for both the treatment and the control groups.
 * The study found no evidence that the LLL intervention (lights, locks, and lines of sight) reduced new household burglary victimization (p. 410).
+
+### Announcements related to Final Exam on 12/18/26
+
+* Reminder: the exam is scheduled for 4 to 5:15pm (in our regular classroom).
+* Solutions to the practice exam questions were sent out over the weekend on ELMS.
+* If I receive exam-related questions before Thursday at noon (ET), I will post the question and answer here (if I determine that the question will be of interest to the entire class).
+* I will not be able to accept any questions after noon (ET) on Thursday.
+* Question #1: Will I need a calculator to calculate bounds on the exam? My answer: no, there will be no calculations on the final exam.
